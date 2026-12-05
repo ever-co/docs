@@ -98,7 +98,7 @@ const config: Config = {
           // URL gave <repo>/docs/<file>.md, a 404 on every doc page. develop is the default branch
           // (master is production). `blob/`, not `edit/`: GitHub sends crawlers on `edit/` to its
           // login page. Checked on a build by `yarn check:edit-urls`.
-          editUrl: "https://github.com/ever-co/ever-docs/blob/develop/website/",
+          editUrl: "https://github.com/ever-co/docs/blob/develop/website/",
         },
         blog: {
           showReadingTime: true,
