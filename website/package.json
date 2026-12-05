@@ -19,7 +19,7 @@
     "write-heading-ids": "docusaurus write-heading-ids",
     "typecheck": "tsc",
     "check:locale-redirects": "node scripts/check-locale-redirects.mjs",
-    "check:edit-urls": "node scripts/check-edit-urls.mjs build https://github.com/ever-co/ever-docs develop",
+    "check:edit-urls": "node scripts/check-edit-urls.mjs build https://github.com/ever-co/docs develop",
     "version": "npx docusaurus --version",
     "spellcheck": "cspell ."
   },
