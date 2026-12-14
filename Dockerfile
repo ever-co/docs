@@ -1,4 +1,4 @@
-FROM node:26.12.1-alpine3.23
+FROM node:26.15.0-alpine3.25
 
 # node:26 images no longer bundle Yarn. Install Yarn classic (matches yarn.lock).
 RUN npm install yarn@1.22.22 -g --force
