@@ -10,6 +10,7 @@ This website was created with [Docusaurus](https://docusaurus.io).
 
 ## Quick Start
 
+- install [Node.js](https://nodejs.org) 26 or newer, then Yarn Classic: `npm install --global yarn` (Node.js no longer ships it)
 - clone and run `yarn install` from the `website` folder
 - run with `yarn start` and browse locally on <http://localhost:3000>
 
