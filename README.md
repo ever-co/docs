@@ -10,6 +10,7 @@ This website was created with [Docusaurus](https://docusaurus.io).
 
 ## Quick Start
 
+- install [Node.js](https://nodejs.org) 26 or newer, then Yarn Classic: `npm install --global yarn` (Node.js no longer ships it)
 - clone and run `yarn install` from the `website` folder
 - run with `yarn start` and browse locally on <http://localhost:3000>
 
@@ -21,7 +22,7 @@ This website was created with [Docusaurus](https://docusaurus.io).
 
 ## Contributors
 
-View the full list of our [contributors](https://github.com/ever-co/ever-docs/graphs/contributors).
+View the full list of our [contributors](https://github.com/ever-co/docs/graphs/contributors).
 
 ## Contact Us
 
@@ -47,7 +48,7 @@ If you discover any issue regarding security, please disclose the information re
 
 ## License
 
-We support the open-source community. If you're building awesome non-profit/open-source projects, we're happy to help and will provide (subject to [acceptance criteria](https://github.com/ever-co/ever-gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)) Ever Gauzy Enterprise edition license and free hosting option! Feel free to contact us at <mailto:ever@ever.co> to make a request. More details are explained in our [Wiki](https://github.com/ever-co/ever-gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects).
+We support the open-source community. If you're building awesome non-profit/open-source projects, we're happy to help and will provide (subject to [acceptance criteria](https://github.com/ever-co/gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)) Ever Gauzy Enterprise edition license and free hosting option! Feel free to contact us at <mailto:ever@ever.co> to make a request. More details are explained in our [Wiki](https://github.com/ever-co/gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects).
 
 GNU General Public License, version 3, as published by the Free Software Foundation.  
 Please see [LICENSE.md](LICENSE.md) file for more details.
@@ -63,13 +64,13 @@ You should have received a copy of the relevant GNU Licenses along with this pro
 ## Trademarks
 
 **Ever**® is a registered trademark of [Ever Co. LTD](https://ever.co).  
-**Ever® Platform™**, **Ever® Teams™**,**Ever® Cloc™**, **Ever® Demand™**, **Ever® Gauzy™** and **Ever® OpenSaaS™** are all trademarks of [Ever Co. LTD](https://ever.co).
+**Ever® Platform™**, **Ever® Teams™**, **Ever® Demand™**, **Ever® Gauzy™** and **Ever® OpenSaaS™** are all trademarks of [Ever Co. LTD](https://ever.co).
 
 The trademarks may only be used with the written permission of Ever Co. LTD. and may not be used to promote or otherwise market competitive products or services. All other brand and product names are trademarks, registered trademarks, or service marks of their respective holders.
 
 #### Copyright © 2024-present, Ever Co. LTD. All rights reserved
 
-[![Known Vulnerabilities](https://snyk.io/test/github/ever-co/ever-docs/badge.svg?targetFile=website%2Fpackage.json)](https://snyk.io/test/github/ever-co/ever-docs?targetFile=website%2Fpackage.json)
+[![Known Vulnerabilities](https://snyk.io/test/github/ever-co/docs/badge.svg?targetFile=website%2Fpackage.json)](https://snyk.io/test/github/ever-co/docs?targetFile=website%2Fpackage.json)
 [![Codacy Badge](https://app.codacy.com/project/badge/Grade/16495a65fe7140f8aea7e5227ea13150)](https://app.codacy.com/gh/ever-co/ever-docs/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 [![DeepScan grade](https://deepscan.io/api/teams/3293/projects/25856/branches/814580/badge/grade.svg)](https://deepscan.io/dashboard#view=project&tid=3293&pid=25856&bid=814580)
 [![FOSSA Status](https://app.fossa.io/api/projects/git%2Bgithub.com%2Fever-co%2Fever-docs.svg?type=shield)](https://app.fossa.io/projects/git%2Bgithub.com%2Fever-co%2Fever-docs?ref=badge_shield)
