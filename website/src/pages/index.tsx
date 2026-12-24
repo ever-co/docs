@@ -15,6 +15,7 @@ import Layout from '@theme/Layout';
 
 import styles from './index.module.css';
 import React from 'react';
+import type { JSX } from 'react';
 
 type FeatureItem = {
   title: string;

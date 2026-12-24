@@ -4,7 +4,7 @@
  * branch that exists, i.e. <repoUrl>/blob/<branch>/website/<path> where website/<path> is a file in
  * this repository.
  *
- *   node scripts/check-edit-urls.mjs [buildDir=build] [repoUrl=https://github.com/ever-co/ever-docs] [branch=develop]
+ *   node scripts/check-edit-urls.mjs [buildDir=build] [repoUrl=https://github.com/ever-co/docs] [branch=develop]
  *
  * Docusaurus joins a string `editUrl` with the doc's path relative to the site directory
  * (docs/<file>.md), so editUrl must end in `.../blob/<branch>/website/`. It was the bare repository
@@ -20,7 +20,7 @@ import {existsSync, readdirSync, readFileSync, statSync} from 'node:fs';
 import {join} from 'node:path';
 
 const buildDir = process.argv[2] || 'build';
-const repoUrl = (process.argv[3] || 'https://github.com/ever-co/ever-docs').replace(/\/$/, '');
+const repoUrl = (process.argv[3] || 'https://github.com/ever-co/docs').replace(/\/$/, '');
 const branch = process.argv[4] || 'develop';
 const prefix = `${repoUrl}/blob/${branch}/website/`;
 
