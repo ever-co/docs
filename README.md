@@ -63,7 +63,7 @@ We support the open-source community. If you're building awesome non-profit/open
 
 The trademarks may only be used with the written permission of Ever Co. LTD. and may not be used to promote or otherwise market competitive products or services. All other brand and product names are trademarks, registered trademarks, or service marks of their respective holders.
 
-#### Copyright © 2024-present, Ever Co. LTD.
+### Copyright © 2024-present, Ever Co. LTD
 
 [![Known Vulnerabilities](https://snyk.io/test/github/ever-co/docs/badge.svg?targetFile=website%2Fpackage.json)](https://snyk.io/test/github/ever-co/docs?targetFile=website%2Fpackage.json)
 [![Codacy Badge](https://app.codacy.com/project/badge/Grade/16495a65fe7140f8aea7e5227ea13150)](https://app.codacy.com/gh/ever-co/ever-docs/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
